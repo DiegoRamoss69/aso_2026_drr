@@ -11,3 +11,4 @@
 [PR0405](./UT4/practica004/PR0405.md)
 [PR0406](./UT4/practica004/PR0406.md)
 [PR0501](./UT4/practica004/PR0501.md)
+[PR0502](./UT4/practica004/PR0502.md)
